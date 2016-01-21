@@ -1,11 +1,11 @@
 ## TCG Rules Preparation 1
 1.	Each player starts the game with 
-•	30 Healths
-•	0 Mana slots
+* 30 Healths
+* 0 Mana slots
 2.	Each player start with a deck of 20 damage cards with the following mana costs
-•	0 0 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 7 8
+* 0 0 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 7 8
 3.	From the deck each player receives
-•	3 random cards has his initial hand
+* 3 random cards has his initial hand
 ## TCG Rules Preparation 2
 1. One player is randomly chosen to be the starting active player
 2. The other player draws a 4th card from his deck to compensate him for not playing the first turn
