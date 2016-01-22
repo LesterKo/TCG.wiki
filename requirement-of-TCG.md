@@ -22,4 +22,3 @@
 1. Bleeding out: if a player’s card deck is empty before the game is over he receives 1 damage instead of drawing a card when it’s his turn.
 2. Overload: if a player draws a card that lets his hand size become > 5 that card is discarded instead of being put into his hand.
 3. Due Card: the 0 mana cards can be played for free but don’t do any damage either. They are just annoyingly taking up space in your hand.
-* 
